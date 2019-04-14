@@ -1,1 +1,1 @@
-TODO
+When using `GEN_DECOUPLED_FILTER`, the module you get is a single module containing a pipeline of modules connected with `DecoupledIO`. Each of the functions will result in a single module in this pipeline.

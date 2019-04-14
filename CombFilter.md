@@ -1,1 +1,1 @@
-TODO
+When using `GEN_COMB_FILTER`, the module you get is a single module containg a combinational block that is funtionally equivalent to the composition of you function chain.
