@@ -5,4 +5,4 @@ Refer to [FilterFunction](https://github.com/ShanghaitechGeekPie/dontcouple/wiki
 Now we have these backends for the generated modules:
 
 * [Combinational Filter](https://github.com/ShanghaitechGeekPie/dontcouple/wiki/CombFilter)
-* [Decoupled Filter](https://github.com/ShanghaitechGeekPie/dontcouple/wiki/DecoupledFilter)
+* [Decoupled Filter](./DecoupledFilter)
