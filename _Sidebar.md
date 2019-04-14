@@ -4,5 +4,5 @@
 * Thunks
   * [Filters](./Filters)
   	1. Common for filters
-  	1. [CombFilter](https://github.com/ShanghaitechGeekPie/dontcouple/wiki/CombFilter)
-  	1. [DecoupledFilter](https://github.com/ShanghaitechGeekPie/dontcouple/wiki/DecoupledFilter)
+  	1. [CombFilter](./CombFilter)
+  	1. [DecoupledFilter](./DecoupledFilter)
