@@ -25,10 +25,11 @@ The composition result is actually not a `FilterFunction` but an ADT describing 
 
 ``` scala
 object Foo extends Dontcouple_Context with Dontcouple_CombFilter_Context with Dontcouple_DecoupledFilter_Context {
-// ...
-val comb_gen = chain(GEN_COMB_FILTER)
-val decoupled_gen = chain(GEN_DECOUPLED_FILTER)
-// ...
+  // ...
+  val comb_gen = chain(GEN_COMB_FILTER)
+  val decoupled_gen = chain(GEN_DECOUPLED_FILTER)
+  // ...
+}
 ```
 
 ... and a module:
