@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="63cm" height="36cm" viewBox="93 134 1249 706" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <ellipse style="fill: #ffffff" cx="707.933" cy="251.466" rx="115.067" ry="115.534"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="707.933" cy="251.466" rx="115.067" ry="115.534"/>
+    <text font-size="28.2218" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="707.933" y="260.027">
+      <tspan x="707.933" y="260.027">sRecv</tspan>
+    </text>
+  </g>
+  <g>
+    <ellipse style="fill: #ffffff" cx="710.867" cy="723.634" rx="115.067" ry="115.534"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="710.867" cy="723.634" rx="115.067" ry="115.534"/>
+    <text font-size="28.2218" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="710.867" y="732.195">
+      <tspan x="710.867" y="732.195">sSend</tspan>
+    </text>
+  </g>
+  <g>
+    <ellipse style="fill: #ffffff" cx="303.933" cy="467.466" rx="209.067" ry="78.5336"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 20 8 4 8; stroke: #000000" cx="303.933" cy="467.466" rx="209.067" ry="78.5336"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="303.933" y="471.366">
+      <tspan x="303.933" y="471.366"></tspan>
+    </text>
+  </g>
+  <g>
+    <ellipse style="fill: #ffffff" cx="198.947" cy="468.656" rx="55.053" ry="49.3435"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="198.947" cy="468.656" rx="55.053" ry="49.3435"/>
+    <text font-size="28.2218" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="198.947" y="477.218">
+      <tspan x="198.947" y="477.218">sIdle</tspan>
+    </text>
+  </g>
+  <g>
+    <ellipse style="fill: #ffffff" cx="393.339" cy="469.253" rx="56.9255" ry="51.8864"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="393.339" cy="469.253" rx="56.9255" ry="51.8864"/>
+    <text font-size="28.2218" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="393.339" y="477.815">
+      <tspan x="393.339" y="477.815">sBusy</tspan>
+    </text>
+  </g>
+  <text font-size="28.2218" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="221" y="583">
+    <tspan x="221" y="583">DecoupledRX</tspan>
+  </text>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 332.517,444.3 A 78.179,78.179 0 0 0 249.809,449.773"/>
+    <polygon style="fill: #000000" points="338.922,448.104 327.872,446.401 332.803,443.768 333.654,438.243 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="338.922,448.104 327.872,446.401 332.803,443.768 333.654,438.243 "/>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 257.507,493.387 A 70.5046,70.5046 0 0 0 340.746,489.11"/>
+    <polygon style="fill: #000000" points="251.493,489.011 262.313,491.827 257.14,493.947 255.732,499.357 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="251.493,489.011 262.313,491.827 257.14,493.947 255.732,499.357 "/>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 592.865,251.466 A 338.595,338.595 0 0 0 302.58,426.412"/>
+    <polygon style="fill: #000000" points="299.024,433.012 299.156,421.832 302.457,426.344 308.047,426.41 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="299.024,433.012 299.156,421.832 302.457,426.344 308.047,426.41 "/>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 299,504 A 298.322,298.322 0 0 0 586.069,723.769"/>
+    <polygon style="fill: #000000" points="593.565,723.701 583.72,729.001 586.068,723.928 583.419,719.005 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="593.565,723.701 583.72,729.001 586.068,723.928 583.419,719.005 "/>
+  </g>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1131.87" cy="470.634" rx="209.067" ry="78.5336"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 20 8 4 8; stroke: #000000" cx="1131.87" cy="470.634" rx="209.067" ry="78.5336"/>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1131.87" y="474.534">
+      <tspan x="1131.87" y="474.534"></tspan>
+    </text>
+  </g>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1026.88" cy="471.824" rx="55.053" ry="49.3435"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="1026.88" cy="471.824" rx="55.053" ry="49.3435"/>
+    <text font-size="28.2218" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1026.88" y="480.385">
+      <tspan x="1026.88" y="480.385">sIdle</tspan>
+    </text>
+  </g>
+  <g>
+    <ellipse style="fill: #ffffff" cx="1221.27" cy="472.421" rx="56.9255" ry="51.8864"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="1221.27" cy="472.421" rx="56.9255" ry="51.8864"/>
+    <text font-size="28.2218" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="1221.27" y="480.982">
+      <tspan x="1221.27" y="480.982">sBusy</tspan>
+    </text>
+  </g>
+  <text font-size="28.2218" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1048.93" y="586.167">
+    <tspan x="1048.93" y="586.167">DecoupledTX</tspan>
+  </text>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1077.74,490.707 A 61.7,61.7 0 0 0 1161.51,498.733"/>
+    <polygon style="fill: #000000" points="1167.14,493.899 1163.88,504.594 1161.98,499.338 1156.63,497.709 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1167.14,493.899 1163.88,504.594 1161.98,499.338 1156.63,497.709 "/>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1168.68,452.565 A 61.6855,61.6855 0 0 0 1084.77,446.333"/>
+    <polygon style="fill: #000000" points="1079.25,451.286 1082.28,440.524 1084.29,445.737 1089.67,447.251 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1079.25,451.286 1082.28,440.524 1084.29,445.737 1089.67,447.251 "/>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 825.935,723.634 A 296.309,296.309 0 0 0 1118.07,521.281"/>
+    <polygon style="fill: #000000" points="1120.36,514.143 1122.3,525.154 1118.22,521.332 1112.72,522.303 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1120.36,514.143 1122.3,525.154 1118.22,521.332 1112.72,522.303 "/>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1121,433 A 291.61,291.61 0 0 0 832.703,250.712"/>
+    <polygon style="fill: #000000" points="825.226,251.256 834.711,245.337 832.693,250.55 835.652,255.293 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="825.226,251.256 834.711,245.337 832.693,250.55 835.652,255.293 "/>
+  </g>
+</svg>

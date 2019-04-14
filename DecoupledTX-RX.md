@@ -76,3 +76,4 @@ class DecoupledFilterBrick[SRC_T <: Data, DST_T <: Data](
 
 We'll explain it concretely later. For the present, let's look at this figure:
 
+[DecoupledFilterBrick_FSM](images/DecoupledFilterBrick_FSM.svg)
