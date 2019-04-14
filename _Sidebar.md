@@ -2,6 +2,7 @@
 * [Operations](https://github.com/ShanghaitechGeekPie/dontcouple/wiki/Operations)
 	1. [DecoupledTX/RX](https://github.com/ShanghaitechGeekPie/dontcouple/wiki/DecoupledTX-RX)
 * Thunks
-	1. Common for filters
-	1. CombFilter
-	1. DecoupledFilter
+	* Filters
+		1. Common for filters
+		1. CombFilter
+		1. DecoupledFilter
