@@ -1,0 +1,1 @@
+`ManyMultiOp` is almost the same as `MultiOp`. It has strictly the same API as `MultiOp`. The key difference is that `ManyMultiOp` uses an additional register in the done check which let it cost one more clock cycle but better performance in working frequency. Refer to [SoManyMultiOp](./SoManyMultiOp) if the number of your sub-operations is still too large.
